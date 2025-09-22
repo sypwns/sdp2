@@ -11,11 +11,19 @@ public class Main {
 
         // ==== Abstract Factory Demo ====
         System.out.println("\n=== Abstract Factory ===");
-        GUIFactory factory = new WinFactory();   // попробуй поменять на new MacFactory()
+        GUIFactory factory = new WinFactory();
         Button button = factory.createButton();
         Checkbox checkbox = factory.createCheckbox();
 
         button.paint();
         checkbox.paint();
+
+
+        System.out.println("\n=== Logistics ===");
+
+        Logistics logistics = new SeaLogistics();
+        logistics.planDelivery();
+
+
     }
 }
